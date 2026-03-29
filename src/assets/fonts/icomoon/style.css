@@ -1,0 +1,304 @@
+@font-face {
+  font-family: 'icomoon';
+  src:  url('fonts/icomoon.eot?v5fjh9');
+  src:  url('fonts/icomoon.eot?v5fjh9#iefix') format('embedded-opentype'),
+    url('fonts/icomoon.ttf?v5fjh9') format('truetype'),
+    url('fonts/icomoon.woff?v5fjh9') format('woff'),
+    url('fonts/icomoon.svg?v5fjh9#icomoon') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^="icon-"], [class*=" icon-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'icomoon' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-edit:before {
+  content: "\e90c";
+}
+.icon-tabler-check .path1:before {
+  content: "\e923";
+  color: rgb(255, 255, 255);
+}
+.icon-tabler-check .path2:before {
+  content: "\e948";
+  margin-left: -1em;
+  color: rgb(28, 115, 130);
+}
+.icon-tabler-check .path3:before {
+  content: "\e949";
+  margin-left: -1em;
+  color: rgb(28, 115, 130);
+}
+.icon-tabler-check .path4:before {
+  content: "\e94a";
+  margin-left: -1em;
+  color: rgb(28, 115, 130);
+}
+.icon-tabler-check .path5:before {
+  content: "\e94b";
+  margin-left: -1em;
+  color: rgb(28, 115, 130);
+}
+.icon-tabler-check .path6:before {
+  content: "\e951";
+  margin-left: -1em;
+  color: rgb(28, 115, 130);
+}
+.icon-alert-triangle:before {
+  content: "\e900";
+}
+.icon-apple:before {
+  content: "\e901";
+}
+.icon-arrow-left:before {
+  content: "\e902";
+}
+.icon-arrows-up-down:before {
+  content: "\e903";
+}
+.icon-chevron-left-new:before {
+  content: "\e904";
+}
+.icon-chevron-right .path1:before {
+  content: "\e905";
+  color: rgb(231, 230, 233);
+}
+.icon-chevron-right .path2:before {
+  content: "\e906";
+  margin-left: -1em;
+  color: rgb(19, 0, 31);
+}
+.icon-chevron-right-new:before {
+  content: "\e907";
+}
+.icon-circle-check-new:before {
+  content: "\e908";
+}
+.icon-credit-card:before {
+  content: "\e909";
+}
+.icon-cross:before {
+  content: "\e90a";
+}
+.icon-download-new:before {
+  content: "\e90b";
+}
+.icon-expor:before {
+  content: "\e90d";
+}
+.icon-eye:before {
+  content: "\e90e";
+}
+.icon-eye-off:before {
+  content: "\e90f";
+}
+.icon-facebook:before {
+  content: "\e910";
+}
+.icon-fill-x .path1:before {
+  content: "\e911";
+  color: rgb(231, 230, 233);
+}
+.icon-fill-x .path2:before {
+  content: "\e912";
+  margin-left: -1em;
+  color: rgb(19, 0, 31);
+}
+.icon-filter:before {
+  content: "\e913";
+}
+.icon-google-play:before {
+  content: "\e914";
+}
+.icon-id:before {
+  content: "\e915";
+}
+.icon-info-circle:before {
+  content: "\e916";
+}
+.icon-instagram:before {
+  content: "\e917";
+}
+.icon-mailnew:before {
+  content: "\e918";
+}
+.icon-nav-chevron-down:before {
+  content: "\e919";
+}
+.icon-nav-dashboard:before {
+  content: "\e91a";
+}
+.icon-nav-lock:before {
+  content: "\e91b";
+}
+.icon-nav-settings:before {
+  content: "\e91c";
+}
+.icon-nav-sparkles:before {
+  content: "\e91d";
+}
+.icon-nav-subscription:before {
+  content: "\e91e";
+}
+.icon-nav-user:before {
+  content: "\e91f";
+}
+.icon-phone:before {
+  content: "\e920";
+}
+.icon-plus-add:before {
+  content: "\e921";
+}
+.icon-search:before {
+  content: "\e922";
+}
+.icon-tabler-check-fill .path1:before {
+  content: "\e924";
+  color: rgb(255, 255, 255);
+}
+.icon-tabler-check-fill .path2:before {
+  content: "\e925";
+  margin-left: -1em;
+  color: rgb(28, 115, 130);
+}
+.icon-bank-cards:before {
+  content: "\e926";
+}
+.icon-bell:before {
+  content: "\e927";
+}
+.icon-building-bank:before {
+  content: "\e928";
+}
+.icon-bulk-upload:before {
+  content: "\e929";
+}
+.icon-calendar-event:before {
+  content: "\e92a";
+}
+.icon-camera:before {
+  content: "\e92b";
+}
+.icon-chart-histogram:before {
+  content: "\e92c";
+}
+.icon-check-2:before {
+  content: "\e92d";
+}
+.icon-check-big:before {
+  content: "\e92e";
+}
+.icon-check-circle .path1:before {
+  content: "\e92f";
+  color: rgb(118, 1, 188);
+}
+.icon-check-circle .path2:before {
+  content: "\e930";
+  margin-left: -1em;
+  color: rgb(118, 1, 188);
+}
+.icon-check-circle .path3:before {
+  content: "\e931";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon-chevron-down:before {
+  content: "\e932";
+}
+.icon-invoice:before {
+  content: "\e933";
+}
+.icon-linkdian:before {
+  content: "\e934";
+}
+.icon-logout:before {
+  content: "\e935";
+}
+.icon-mail:before {
+  content: "\e936";
+}
+.icon-menu:before {
+  content: "\e937";
+}
+.icon-nav-add:before {
+  content: "\e938";
+}
+.icon-nav-exnpor:before {
+  content: "\e939";
+}
+.icon-package:before {
+  content: "\e93a";
+}
+.icon-package-1:before {
+  content: "\e93b";
+}
+.icon-pen:before {
+  content: "\e93c";
+}
+.icon-phone-1:before {
+  content: "\e93d";
+}
+.icon-pin:before {
+  content: "\e93e";
+}
+.icon-rocket:before {
+  content: "\e93f";
+}
+.icon-setting:before {
+  content: "\e940";
+}
+.icon-shopping-cart:before {
+  content: "\e941";
+}
+.icon-star-filled:before {
+  content: "\e942";
+}
+.icon-tabler-eye:before {
+  content: "\e943";
+}
+.icon-tabler-icon-circle .path1:before {
+  content: "\e944";
+  color: rgb(19, 0, 31);
+}
+.icon-tabler-icon-circle .path2:before {
+  content: "\e945";
+  margin-left: -1em;
+  color: rgb(19, 0, 31);
+}
+.icon-tabler-icon-circle .path3:before {
+  content: "\e946";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon-tabler-line-rocket:before {
+  content: "\e947";
+}
+.icon-tabler-trash:before {
+  content: "\e94c";
+  color: #f44336;
+}
+.icon-trash1:before {
+  content: "\e94d";
+}
+.icon-truck-delivery:before {
+  content: "\e94e";
+}
+.icon-twitter:before {
+  content: "\e94f";
+}
+.icon-upload:before {
+  content: "\e950";
+}
